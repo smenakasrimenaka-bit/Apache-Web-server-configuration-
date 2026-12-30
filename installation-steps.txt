@@ -1,0 +1,26 @@
+
+APACHE SERVER INSTALLATION
+
+Platform: Ubuntu Linux (WSL)
+
+Step 1: Update package list
+sudo apt update
+
+Step 2: Install Apache
+sudo apt install apache2 -y
+
+Step 3: Check Apache version
+apache2 -v
+
+Step 4: Start Apache server
+sudo service apache2 start
+
+Step 5: Check server status
+sudo service apache2 status
+
+Step 6: Test Apache
+Open browser and enter:
+http://localhost
+
+Expected Output:
+Apache2 Ubuntu Default Page
